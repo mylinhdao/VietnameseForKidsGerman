@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import { learningSequence, words, type Word } from './data/words'
 import { sentences } from './data/sentences'
+import { newWordsForSession } from './data/sessionPlanning'
 
 const PROGRESS_KEY = 'wort-fuer-wort-session-progress-v3'
 const PREVIOUS_PROGRESS_KEY = 'wort-fuer-wort-spaced-progress-v2'
 const LEGACY_MASTERED_KEY = 'wort-fuer-wort-mastered-v1'
 const DIRECTION_KEY = 'wort-fuer-wort-direction-v1'
-const NEW_WORDS_PER_SESSION = 5
 const SENTENCE_PROGRESS_KEY = 'wort-fuer-wort-sentence-progress-v1'
 type DirectionMode = 'german-to-vietnamese' | 'vietnamese-to-german' | 'random'
 type WordProgress = { stage: number; dueRound: number | null }
@@ -30,7 +30,8 @@ function makeSessionQueue(selectedWords: Word[], progress: ProgressMap, round: n
     return record && record.stage < 5 && record.dueRound !== null && record.dueRound <= round
   })
   const unseen = learningSequence.filter((word) => selectedIds.has(word.id) && !progress[word.id])
-  const newWordIds = shuffle(unseen.slice(0, NEW_WORDS_PER_SESSION).map((word) => word.id))
+  const newWordLimit = newWordsForSession(due.length)
+  const newWordIds = shuffle(unseen.slice(0, newWordLimit).map((word) => word.id))
   return shuffle([...due.map((word) => word.id), ...newWordIds])
 }
 
