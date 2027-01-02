@@ -1,0 +1,22 @@
+[
+  { "id": "satz-01", "vietnamese": "Tôi ăn cơm.", "german": "Ich esse Reis.", "wordTerms": ["tôi", "ăn", "cơm"] },
+  { "id": "satz-02", "vietnamese": "Tôi uống nước.", "german": "Ich trinke Wasser.", "wordTerms": ["tôi", "uống", "nước"] },
+  { "id": "satz-03", "vietnamese": "Bạn đọc sách.", "german": "Du liest ein Buch.", "wordTerms": ["bạn", "đọc", "sách"] },
+  { "id": "satz-04", "vietnamese": "Mẹ uống sữa.", "german": "Mama trinkt Milch.", "wordTerms": ["mẹ", "uống", "sữa"] },
+  { "id": "satz-05", "vietnamese": "Bố ăn bánh mì.", "german": "Papa isst Brot.", "wordTerms": ["bố", "ăn", "bánh mì"] },
+  { "id": "satz-06", "vietnamese": "Con mèo ngủ.", "german": "Die Katze schläft.", "wordTerms": ["con", "mèo", "ngủ"] },
+  { "id": "satz-07", "vietnamese": "Con chó chạy.", "german": "Der Hund rennt.", "wordTerms": ["con", "chó", "chạy"] },
+  { "id": "satz-08", "vietnamese": "Em bé cười.", "german": "Das Baby lacht.", "wordTerms": ["em bé", "cười"] },
+  { "id": "satz-09", "vietnamese": "Bạn tôi vui.", "german": "Mein Freund ist fröhlich.", "wordTerms": ["bạn", "tôi", "vui"] },
+  { "id": "satz-10", "vietnamese": "Hôm nay nóng.", "german": "Heute ist es heiß.", "wordTerms": ["hôm nay", "nóng"] },
+  { "id": "satz-11", "vietnamese": "Ngày mai tôi đi học.", "german": "Morgen gehe ich zur Schule.", "wordTerms": ["ngày mai", "tôi", "đi", "học"] },
+  { "id": "satz-12", "vietnamese": "Chúng tôi ở nhà.", "german": "Wir sind zu Hause.", "wordTerms": ["chúng tôi", "ở", "nhà"] },
+  { "id": "satz-13", "vietnamese": "Sách ở trên bàn.", "german": "Das Buch liegt auf dem Tisch.", "wordTerms": ["sách", "ở", "trên", "bàn"] },
+  { "id": "satz-14", "vietnamese": "Mẹ ở nhà.", "german": "Mama ist zu Hause.", "wordTerms": ["mẹ", "ở", "nhà"] },
+  { "id": "satz-15", "vietnamese": "Tôi thích chó.", "german": "Ich mag Hunde.", "wordTerms": ["tôi", "thích", "chó"] },
+  { "id": "satz-16", "vietnamese": "Tôi có một con mèo.", "german": "Ich habe eine Katze.", "wordTerms": ["tôi", "có", "một", "con", "mèo"] },
+  { "id": "satz-17", "vietnamese": "Con voi to.", "german": "Der Elefant ist groß.", "wordTerms": ["con", "voi", "to"] },
+  { "id": "satz-18", "vietnamese": "Giáo viên ở trường học.", "german": "Die Lehrkraft ist in der Schule.", "wordTerms": ["giáo viên", "ở", "trường học"] },
+  { "id": "satz-19", "vietnamese": "Chúng ta chơi bóng.", "german": "Wir spielen Ball.", "wordTerms": ["chúng ta", "chơi", "bóng"] },
+  { "id": "satz-20", "vietnamese": "Tôi đọc truyện.", "german": "Ich lese eine Geschichte.", "wordTerms": ["tôi", "đọc truyện"] }
+]

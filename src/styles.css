@@ -33,27 +33,34 @@ h2 { margin: 4px 0 0; color: #2a3932; font-family: 'Nunito', sans-serif; font-si
 .progress-label { display: flex; align-items: center; gap: 6px; padding-bottom: 3px; color: #7d877f; font-size: 11px; font-weight: 700; }
 .progress-star { color: #edac48; font-size: 15px; }
 .progress-summary { display: flex; align-items: center; gap: 11px; }
+.stage-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 4px 0 15px; }
+.stage-stat { display: flex; min-height: 58px; flex-direction: column; align-items: center; justify-content: center; padding: 8px 4px; border: 1px solid #eae6dc; border-radius: 12px; background: #fffefa; }
+.stage-stat.secure { border-color: #cee3d4; background: #edf5ef; }
+.stage-count { color: #29795f; font-size: 19px; font-weight: 900; line-height: 1.1; }
+.stage-name { margin-top: 4px; color: #7d877f; font-size: 9px; font-weight: 800; text-align: center; }
+.stage-stat.secure .stage-name { color: #29795f; }
 .reset-progress-button { padding: 5px 0; border: 0; background: transparent; color: #7d877f; font-size: 10px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .reset-progress-button:hover:not(:disabled) { color: var(--dark-green); }
 .reset-progress-button:disabled { color: #b7bab3; cursor: default; }
 .category-picker { display: flex; gap: 7px; overflow-x: auto; margin: 0 -2px 12px; padding: 2px 2px 5px; scrollbar-width: thin; }
+.filter-group { margin-bottom: 4px; }
+.filter-label { margin: 0 0 6px 2px; color: #7d877f; font-size: 10px; font-weight: 800; letter-spacing: .04em; }
 .category-button { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 7px; min-height: 34px; padding: 0 11px; border: 1px solid #eae6dc; border-radius: 999px; background: #fffefa; color: #68746d; font-size: 10px; font-weight: 800; cursor: pointer; }
 .category-button span { display: grid; min-width: 17px; height: 17px; place-items: center; padding: 0 4px; border-radius: 999px; background: #f2f0e9; color: #8a9189; font-size: 9px; }
 .category-button.selected { border-color: #29795f; background: #29795f; color: #fff; }
 .category-button.selected span { background: #ffffff2a; color: #fff; }
 .progress-track { height: 5px; overflow: hidden; margin-bottom: 16px; border-radius: 99px; background: #eeeae1; }
 .progress-fill { height: 100%; border-radius: inherit; background: linear-gradient(90deg, #6bb795, #328369); transition: width .25s ease; }
-.flashcard { min-height: 330px; padding: 19px 24px 23px; border: 1px solid #eee9de; border-radius: 19px; background: #fffefa; box-shadow: 0 12px 35px #604d2510, 0 2px 6px #604d2508; text-align: center; }
+.flashcard { min-height: 270px; padding: 19px 24px 23px; border: 1px solid #eee9de; border-radius: 19px; background: #fffefa; box-shadow: 0 12px 35px #604d2510, 0 2px 6px #604d2508; text-align: center; }
 .card-topline { display: flex; align-items: center; justify-content: space-between; }
 .category-chip { padding: 6px 10px; border-radius: 999px; background: #eef6ef; color: #48805c; font-size: 10px; font-weight: 800; }
 .card-count { color: #36463e; font-size: 11px; font-weight: 800; }
 .card-count span { color: #a7aaa2; font-weight: 600; }
-.word-art { height: 76px; display: grid; place-items: center; margin: 17px auto 8px; font-size: 52px; }
 .word-label { font-size: 9px; letter-spacing: 1.25px; }
 .word-prompt { margin-top: 10px; color: #263a31; font-family: 'Nunito', sans-serif; font-size: clamp(27px, 6vw, 36px); font-weight: 900; letter-spacing: -.6px; }
 .translation { margin-top: 3px; color: #8d958d; font-size: 12px; font-weight: 600; }
 .translation span { padding: 0 4px; color: #d3b16b; }
-.card-actions { margin-top: 17px; }
+.card-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 17px; }
 .reveal-button, .speak-button { min-height: 42px; padding: 0 18px; border: 0; border-radius: 11px; background: #edf5ef; color: var(--dark-green); font-size: 12px; font-weight: 800; cursor: pointer; transition: background .15s, transform .15s; }
 .reveal-button:hover, .speak-button:hover { background: #e2efe5; transform: translateY(-1px); }
 .reveal-button span { margin-left: 9px; font-size: 16px; }
